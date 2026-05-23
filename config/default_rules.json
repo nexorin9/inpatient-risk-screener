@@ -1,0 +1,21 @@
+{
+  "interval_threshold_days": 15,
+  "diagnosis_similarity_weight": 1.0,
+  "amount_anomaly_weight": 1.0,
+  "interval_weight": 1.0,
+  "high_risk_threshold": 0.7,
+  "similarity_thresholds": {
+    "high": 0.8,
+    "medium": 0.5,
+    "low": 0.0
+  },
+  "amount_anomaly_thresholds": {
+    "high": 0.3,
+    "medium": 0.15,
+    "low": 0.0
+  },
+  "interval_rules": {
+    "high_risk_days": 15,
+    "medium_risk_days": 30
+  }
+}
